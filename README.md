@@ -10,7 +10,7 @@ I design, build and run my own products, and I do the same for small businesses.
 <a href="https://dev4.me/"><img src="https://img.shields.io/badge/dev4.me-0E8A7D?style=for-the-badge" alt="Website dev4.me"></a>
 <a href="https://linkedin.com/in/julienvigneron"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://www.malt.fr/profile/julienvigneron"><img src="https://img.shields.io/badge/Malt-FC5757?style=for-the-badge" alt="Malt"></a>
-<a href="mailto:gnos28@gmail.com"><img src="https://img.shields.io/badge/Email-444444?style=for-the-badge" alt="Email"></a>
+<a href="mailto:contact@dev4.me"><img src="https://img.shields.io/badge/Email-444444?style=for-the-badge" alt="Email"></a>
 </p>
 
 ## 🚀 My projects
