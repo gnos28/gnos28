@@ -1,30 +1,78 @@
-# 💫 About Me:
 <h1 align="center">Julien VIGNERON</h1>
 
-
-## 📀 Dev typescript next express & google script
-
-### 👨‍💻 All of my projects are available at [dev4.me](https://dev4.me/)
-### 📫 Reach me at **gnos28@gmail.com**
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gnos28&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
-
-
-# 💬 Connect with me:
 <p align="center">
-<a href="https://linkedin.com/in/julienvigneron" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="julienvigneron" height="45" width="60" /></a> <a href="https://www.malt.fr/profile/julienvigneron" target="blank"><img align="center" src="https://monteirodigital.fr/wp-content/uploads/2021/04/malt_picto_color.png" alt="julienvigneron" height="45" width="45" /></a>
+<b>French freelance developer · web & mobile apps, automation, applied AI</b><br>
+I design, build and run my own products, and I do the same for small businesses.<br>
+🇫🇷 Based in Nogent-le-Rotrou, France
 </p>
 
-# 🚀 Beat me there!
 <p align="center">
-<a href="https://pixelatwork.fr/vignos/" target="_blank" rel="noreferrer">canvas shooter</a>
-<br>
-<img src="https://pixelatwork.fr/vignos/img/spaceship.png" alt="spaceship" width="60" height="60"/>
+<a href="https://dev4.me/"><img src="https://img.shields.io/badge/dev4.me-0E8A7D?style=for-the-badge" alt="Website dev4.me"></a>
+<a href="https://linkedin.com/in/julienvigneron"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://www.malt.fr/profile/julienvigneron"><img src="https://img.shields.io/badge/Malt-FC5757?style=for-the-badge" alt="Malt"></a>
+<a href="mailto:gnos28@gmail.com"><img src="https://img.shields.io/badge/Email-444444?style=for-the-badge" alt="Email"></a>
 </p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Type-graphql](https://img.shields.io/badge/-TypeGraphQL-%23C04392?style=for-the-badge) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Gimp Gnu Image Manipulation Program](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
+## 🚀 My projects
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=gnos28&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=gnos28&theme=dark&hide_border=true)<br/>
+| Project | What it does | Status |
+| :-- | :-- | :-- |
+| 🌐&nbsp;**[dev4me](https://dev4.me/)** | My freelance studio: AI agents, automation, custom apps and training | Live |
+| 🥗&nbsp;**[yum4me](https://yum4.me/)** | Nutrition tracking on web and Android: photo, voice and barcode logging, 33 indicators, 14 languages, and Yumi, an AI coach | Live |
+| 🧾&nbsp;**taf4me** | Business cockpit: time tracking, quotes, invoices, reminders, dashboards and a client portal | In-house&nbsp;tool |
+| 🛸&nbsp;**[fly4me](https://fly.dev4.me/)** | Browser shoot'em up built with Babylon.js: enemies that dodge, bosses, power-ups and an online leaderboard | Playable |
+| ♠️&nbsp;**hud4me** | Poker stats notebook: 28 indicators per player, works offline, no account needed | In&nbsp;development |
+
+## 🥗 A look at yum4me
+
+<p align="center">
+<a href="https://yum4.me/"><img src="https://dev4.me/yum4me/journal.webp" alt="yum4me daily food journal, meal by meal" width="23%"></a>
+<a href="https://yum4.me/"><img src="https://dev4.me/yum4me/photo-repas.webp" alt="A meal photo analysed by yum4me's AI" width="23%"></a>
+<a href="https://yum4.me/"><img src="https://dev4.me/yum4me/graphiques.webp" alt="One month of tracking charts in yum4me" width="23%"></a>
+<a href="https://yum4.me/"><img src="https://dev4.me/yum4me/yumi-restaurant.webp" alt="Yumi, the AI coach, recommending a dish at a restaurant" width="23%"></a>
+</p>
+
+## 🎮 Beat me there!
+
+<p align="center">
+<a href="https://fly.dev4.me/"><img src="assets/fly4me.gif" alt="fly4me gameplay: archipelago, desert, then orbit" width="256"></a><br>
+<b><a href="https://fly.dev4.me/">Play fly4me in your browser</a></b> and try to top the leaderboard.
+</p>
+
+## 💻 Tech stack
+
+**Web & mobile**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Babylon.js](https://img.shields.io/badge/Babylon.js-BB464B?style=for-the-badge&logo=babylondotjs&logoColor=white)
+
+**Backend & data**<br>
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+
+**Applied AI**<br>
+![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-5B4B8A?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4F6FD8?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![Google ADK](https://img.shields.io/badge/Google_ADK-1A73E8?style=for-the-badge)
+![Genkit](https://img.shields.io/badge/Genkit-C43E00?style=for-the-badge)
+
+**Automation & infrastructure**<br>
+![Google Apps Script](https://img.shields.io/badge/Apps_Script_+_CLASP-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-188038?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
+
+## 📊 Activity
+
+![Contribution streak](https://streak-stats.demolab.com/?user=gnos28&theme=dark&hide_border=true)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gnos28&theme=dark&hide_border=true&layout=compact)
